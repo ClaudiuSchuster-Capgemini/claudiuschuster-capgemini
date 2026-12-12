@@ -2,11 +2,11 @@
 
 ## Hi there 🫰🌈
 
-I'm `Claudiu` — human being from planet Earth.
+I’m `Claudiu` — human being from planet Earth.
 
-As a **Security Architect at Capgemini** in Cloud Infrastructure Services, I help teams turn business requirements into cloud security controls they can operate day to day.
+I’m a generalist at heart. I like following a click all the way from the button on the screen to the infrastructure behind it. Sometimes the best thing I can do for the person clicking it is automate that step.
 
-Building a data centre in Iceland and running Kubernetes clusters taught me how architecture decisions play out in production. I bring that perspective to design reviews, technical documentation and mentoring.
+As a **Security Architect at Capgemini**, I help teams build cloud systems they can understand, trust and run day to day.
 
 ## My GitHub activity
 
