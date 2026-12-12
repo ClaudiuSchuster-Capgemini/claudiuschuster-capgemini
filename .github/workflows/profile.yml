@@ -1,0 +1,48 @@
+name: Refresh profile figures
+
+on:
+  schedule:
+    - cron: '41 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-figures
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'claudiuschuster-capgemini/claudiuschuster-capgemini' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Read the public profile at this revision
+        run: |
+          set -eu
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --no-tags --depth=1 origin refs/heads/main
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach "$GITHUB_SHA"
+
+      - name: Run offline checks
+        run: python3 -IB -m unittest discover -s tests
+
+      - name: Render the contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -IB scripts/activity.py "$RUNNER_TEMP/figures"
+
+      - name: Update the figures branch only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git config --local user.name 'Claudiu Schuster'
+          git config --local user.email 'claudiu.schuster@capgemini.com'
+          git config --local credential.https://github.com.helper '!gh auth git-credential'
+          python3 -IB scripts/publish.py "$RUNNER_TEMP/figures" --main "$GITHUB_SHA"
