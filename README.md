@@ -10,7 +10,8 @@ As a **Security Architect at Capgemini**, I help teams build cloud systems they 
 
 ## My GitHub activity
 
-Most of my work happens in private repositories. GitHub shares those contributions as anonymous counts. The breakdown by type covers only the work GitHub makes visible.
+Most of my work happens in private repositories. GitHub shares those contributions as anonymous counts.<br>
+The breakdown by type covers only the work GitHub makes visible.
 
 <p align="center">
   <img width="410" src="https://raw.githubusercontent.com/claudiuschuster-capgemini/claudiuschuster-capgemini/refs/heads/oss-oo/profile-figures/mix.svg" alt="Contributions shared as anonymous counts and other contributions">
