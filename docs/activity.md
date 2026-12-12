@@ -1,27 +1,63 @@
-# Behind the figures
+# Reading my GitHub activity
 
-The [profile workflow](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/actions/workflows/profile.yml) refreshes the charts daily at 05:41 UTC, on a push to main, or when started manually. A scheduled run can start later if the runner queue is busy.
+[Claudiu Schuster](https://github.com/claudiuschuster-capgemini) · [Activity report](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/tree/oss-oo/profile-figures) · [Refresh history](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/actions/workflows/profile.yml)
 
-## What the numbers mean
+The calendar answers **when** I contributed. GitHub can include work in private and internal repositories without revealing the projects behind it. The category counts answer a narrower question about the **kinds of work** visible to the workflow.
 
-- **Contribution mix** compares the restricted count GitHub shares with the rest of the profile calendar. Private and internal contributions stay together. If GitHub reports no restricted count, the chart leaves the split out.
-- **Weekly rhythm** combines all Mondays, all Tuesdays and so on across the displayed calendar. An active day is a day with at least one contribution.
-- **Visible work** uses GitHub's separate counters for commits, pull requests, issues, reviews and created repositories. A zero describes the visible counter. No private work is assigned to a category.
-- **Last 28 days** uses the most recent 28 dates of that same calendar. The final day can still be in progress.
-- **Yearly view** shows the twelve calendar months ending on the last date in the profile calendar. GitHub’s annual totals use January through December in UTC.
+For example, a day with several contributions and no visible commits can be perfectly consistent. The calendar can include private activity, reviews or issues. The charts never guess which category an anonymous contribution belongs to.
 
-The [text report](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/tree/oss-oo/profile-figures) also includes each available contribution year, repository counts per category, activity streaks, monthly totals and visible account statistics. Pull request and issue states are snapshot counts across the profile’s history.
+## What each chart shows
 
-GitHub sets the calendar boundaries. The [profile contribution rules](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference) determine what counts. The [visibility setting](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/manage-visibility-settings-for-private-contributions-and-achievements) controls anonymous contributions.
+| Chart | How to read it |
+| --- | --- |
+| **Contribution mix** | The ring shows the full calendar total. When GitHub supplies a separate private and internal count, **Other** is the remainder. A blue ring shows the total without a split. An empty calendar has a grey ring. |
+| **Weekly rhythm** | Each bar adds up one weekday across the full calendar. Monday combines all Mondays, including those with no activity. |
+| **Visible work** | GitHub counts commits, pull requests, issues, reviews and new repositories separately. A zero applies only to activity visible in that category. |
+| **Last 28 days** | Each point represents a calendar day. The four weeks end on the latest date GitHub returned. The last day can still be in progress. |
+| **Monthly contributions** | Each bar covers one of twelve calendar months, ending with the month of the latest date. The last bar grows as the month progresses. |
 
-## Where the data goes
+An **active day** has at least one contribution. Counts describe activity on this account. They cannot tell you how much time a change took or how valuable it was.
 
-The query requests only the account identifier, calendar dates and counts. It does not read repository contents, client names, issue titles or commit messages. Rendering runs locally on the workflow runner, without a third-party statistics service. The job uses GitHub's temporary token for this repository.
+## Comparing time periods
 
-The generated SVGs and text summary are public on the [figures branch](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/tree/oss-oo/profile-figures). Keeping automated commits off main avoids adding a profile edit to the contribution calendar on every refresh. Earlier snapshots remain in the branch history even if you later change your visibility settings.
+The [activity report](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/tree/oss-oo/profile-figures) gives the underlying figures in text.
 
-## Maintenance
+- **Profile calendar.** GitHub supplies the dates. Its calendar can span more than 365 days and touch 13 months. The report lists each month it touches, including partial months.
+- **Rolling totals.** The 7, 28, 90, 180 and 365-day rows all end on the same date. The windows overlap.
+- **Calendar years.** A separate query covers each year from January through December in UTC. The current year shows progress to date.
+- **Account snapshot.** Open, closed and merged counts describe the state of visible items at refresh time, regardless of when they were created.
 
-Run `python3 -IB -m unittest discover -s tests` for the offline checks. To preview, use an authenticated GitHub CLI with access to the public profile and run `python3 -IB scripts/activity.py preview` with a new output directory.
+GitHub explains [which contributions count](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference) and [how private activity is shared](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/manage-visibility-settings-for-private-contributions-and-achievements).
 
-An incomplete response stops publication. The previous figures remain in place. If the dates stop advancing, check the last Actions run. To request a refresh, choose **Refresh profile figures** and **Run workflow** on main.
+## How the figures are published
+
+The [workflow](../.github/workflows/profile.yml) runs after a push to `main`, on request and on a daily schedule at 05:41 UTC. A queued run can start later.
+
+1. [Read the counts](../scripts/activity.py). The query checks the account name and ID, then reads calendar dates, contribution counts and account totals. It requests no project names, issue titles, commit messages or repository contents.
+2. [Draw the charts](../scripts/charts.py). After checking for missing dates and reconciling daily counts with the calendar total, the runner builds five SVGs and the text report. No external statistics service receives the data.
+3. [Publish changes](../scripts/publish.py). The job uses GitHub’s temporary repository token to update the figures branch only when the output changes. Keeping these commits off `main` avoids counting routine refreshes as profile edits.
+
+The figures and their history are public. Changing profile visibility later does not remove previously published counts. A failed data check leaves the last successful report in place.
+
+<details>
+<summary>Testing and maintenance</summary>
+
+Run the offline tests from the repository root with Python 3 and Git.
+
+```sh
+python3 -IB -m unittest discover -s tests
+```
+
+For a local preview, authenticate the GitHub CLI and choose a new output directory.
+
+```sh
+python3 -IB scripts/activity.py ../profile-preview
+```
+
+A local session may have access to more activity than the workflow. Keep its output private. To refresh the published report, open [Refresh profile figures](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/actions/workflows/profile.yml), select **Run workflow** and choose `main`.
+
+</details>
+
+## Reuse
+
+The profile tools and their documentation are available under the [MIT License](../LICENSE). The [chart renderer](../scripts/charts.py) works with daily counts and needs no external chart service. The workflow and queries in this repository are specific to my account.

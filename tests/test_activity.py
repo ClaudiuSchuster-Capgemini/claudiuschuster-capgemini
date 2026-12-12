@@ -49,7 +49,7 @@ class TestProfile(unittest.TestCase):
         text = activity["readable"](days, restricted, counts, reach, profile, {})
         self.assertIn("| Sunday | 1 |", text)
         self.assertIn("| Saturday | 7 |", text)
-        self.assertIn("most recent 28 days — 0", text)
+        self.assertIn("| 28 days | 0 | 0 |", text)
         self.assertIn("Longest run of consecutive active days — 7", text)
         self.assertIn("| 2024-12 | 28 | 7 |", text)
 
@@ -118,6 +118,42 @@ class TestProfile(unittest.TestCase):
                             self.assertTrue(value.startswith("#"))
             with self.assertRaises(FileExistsError):
                 activity["write_charts"](folder, *inputs)
+
+    def test_report_distinguishes_annual_and_visible_totals(self):
+        days, restricted, counts, reach, profile = calendar(fixture())
+        history = {2025: (0, 0, 0, 0, 0, 0, 0), 2024: (1280, 1200, 18, 15, 9, 6, 2)}
+        text = activity["readable"](days, restricted, counts, reach, profile, history)
+        self.assertIn("| 28 | 7 | 7 |", text)
+        self.assertIn("| 2025 | 0 | — |", text)
+        self.assertIn("| 2024 | 1,280 | 1,200 |", text)
+        self.assertIn("| 2024 | 18 | 15 | 9 | 6 | 2 |", text)
+        self.assertIn("**24** private and internal contributions", text)
+        self.assertIn("remaining **4**", text)
+        self.assertIn("| Commits | 2 | 0 |", text)
+        self.assertIn("| 2025-12 | 0 | 0 |", text)
+        self.assertIn("| 2024-12 | 28 | 7 |", text)
+        self.assertEqual(text.count("## Calendar years\n"), 1)
+        self.assertIn("/blob/main/docs/activity.md", text)
+
+    def test_profile_links_and_layout(self):
+        page = (ROOT / "README.md").read_text()
+        self.assertIn("anonymous counts.<br>\nThe breakdown by type", page)
+        self.assertIn("(https://oss-oo.io/ClaudiuSchuster)", page)
+        self.assertIn("(https://github.com/ClaudiuSchuster)", page)
+        base = "https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini"
+        self.assertIn(f"({base}/tree/oss-oo/profile-figures)", page)
+        self.assertIn(f"({base}/blob/main/docs/activity.md)", page)
+
+    def test_documentation_and_license(self):
+        page = (ROOT / "README.md").read_text()
+        guide = (ROOT / "docs/activity.md").read_text()
+        self.assertIn("[MIT License](../LICENSE)", guide)
+        self.assertIn("/blob/main/LICENSE)", page)
+        self.assertTrue((ROOT / "LICENSE").read_text().startswith("MIT License\n"))
+        for path in (".github/workflows/profile.yml", "scripts/activity.py",
+                     "scripts/charts.py", "scripts/publish.py"):
+            self.assertIn(f"](../{path})", guide)
+            self.assertTrue((ROOT / path).is_file())
 
     def test_quiet_profile(self):
         data = fixture()

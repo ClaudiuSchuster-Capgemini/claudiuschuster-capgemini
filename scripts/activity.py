@@ -189,58 +189,82 @@ def readable(days, restricted, work, reach, profile, history):
             weeks.add(day.isocalendar()[:2])
         streak = streak + 1 if n else 0
         longest = max(streak, longest)
+    root = f"https://github.com/{LOGIN}"
+    guide = f"{root}/{LOGIN}/blob/main/docs/activity.md"
     summary = [
-        "# Contribution calendar", "",
-        f"{duration(days)} · GitHub profile calendar", "",
-        f"- Contributions shown by GitHub — {total:,}",
-        f"- Active days — {sum(n > 0 for _, n in days):,}",
-        f"- Contributions in the most recent 28 days — {sum(n for _, n in days[-28:]):,}",
+        "# GitHub activity · Claudiu Schuster", "",
+        f"[Profile]({root}) · [How to read the charts]({guide}) · [Calendar years](#calendar-years)", "",
+        f"**Profile calendar** · {duration(days)}", "",
+        "| Contributions | Active days | Peak in one day |",
+        "| ---: | ---: | ---: |",
+        f"| {total:,} | {sum(n > 0 for _, n in days):,} | {max(n for _, n in days):,} |", "",
     ]
     if restricted:
-        summary += [f"- Private and internal contributions shared as counts — {restricted:,}",
-                    f"- Other contributions — {total - restricted:,}"]
+        summary += [
+            f"GitHub includes **{restricted:,}** private and internal contributions as anonymous counts. "
+            f"The remaining **{total - restricted:,}** appear as **Other** in the chart."
+        ]
     else:
-        summary += ["- No separate private contribution count is shown."]
-    summary += ["", "## Visible work", "",
-                "GitHub shares private activity as a count. Only the categories GitHub reports "
-                "are listed below. They may not add up to the calendar total.", ""]
-    summary += ["| Category | Contributions | Distinct repositories |", "| --- | ---: | ---: |"]
+        summary.append("No separate private contribution count is available for this period.")
+    summary += [
+        "", "## Visible work", "",
+        "GitHub reports each category separately. Anonymous contributions count towards the "
+        "calendar total without being assigned to a category.", "",
+        "| Category | Contributions | Distinct repositories |", "| --- | ---: | ---: |",
+    ]
     for key, (label, _) in KINDS.items():
         breadth = f"{reach[key]:,}" if key in reach else "—"
         summary.append(f"| {label} | {work[key]:,} | {breadth} |")
-    summary += ["", "A repository can appear in more than one category.",
-                "", "## Pace", "",
-                f"- Active weeks (Monday through Sunday) — {len(weeks)}",
-                f"- Longest run of consecutive active days — {longest}",
-                f"- Consecutive active days ending on the last calendar date — {streak}",
-                f"- Highest daily count — {max(n for _, n in days):,}", "",
-                "| Window ending on the last date | Contributions | Active days |",
-                "| --- | ---: | ---: |"]
+    summary += [
+        "", "A repository can appear in more than one category. The last row counts repositories themselves.",
+        "", "## Calendar years", "",
+        "Each year uses UTC dates from January through December. The current year is in progress. "
+        "A dash means GitHub provides no separate private count.", "",
+        "| Year | All contributions | Private and internal |", "| --- | ---: | ---: |",
+    ]
+    for year, (annual, private, *_) in history.items():
+        shared = f"{private:,}" if private else "—"
+        summary.append(f"| {year} | {annual:,} | {shared} |")
+    summary += [
+        "", "### Visible contributions by year", "",
+        "| Year | Commits | Pull requests | Reviews | Issues | Repositories created |",
+        "| --- | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    for year, values in history.items():
+        summary.append(f"| {year} | " + " | ".join(f"{n:,}" for n in values[2:]) + " |")
+    summary += [
+        "", "## Recent activity", "",
+        f"Each period ends on {days[-1][0].isoformat()}. An active day has at least one contribution.", "",
+        "| Period | Contributions | Active days |", "| --- | ---: | ---: |",
+    ]
     for n in (7, 28, 90, 180, 365):
         window = days[-n:]
         summary.append(f"| {n} days | {sum(v for _, v in window):,} | {sum(v > 0 for _, v in window)} |")
-    summary += ["", "## By month", "",
-                "The first and last months may be partial.", "",
-                "| Month | Contributions | Active days |", "| --- | ---: | ---: |"]
+    summary += [
+        "", "Across the full profile calendar", "",
+        f"- Active weeks (Monday through Sunday) — {len(weeks)}",
+        f"- Longest run of consecutive active days — {longest}",
+        f"- Consecutive active days through {days[-1][0].isoformat()} — {streak}",
+        "", "## Monthly contributions", "",
+        "The chart shows the latest twelve calendar months. This table includes every month "
+        "the profile calendar touches. The first and last months may be partial.", "",
+        "| Month | Contributions | Active days |", "| --- | ---: | ---: |",
+    ]
     summary.extend(f"| {month} | {n:,} | {active[month]} |" for month, n in reversed(months.items()))
-    summary += ["", "## Calendar years", "",
-                "GitHub contribution years, using UTC year boundaries. Category counts cover visible work only.", "",
-                "| Year | Total | Private and internal | Commits | Pull requests | Reviews | Issues | Repos created |",
-                "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
-    for year, values in history.items():
-        cells = [f"{v:,}" if i != 1 or v else "—" for i, v in enumerate(values)]
-        summary.append(f"| {year} | " + " | ".join(cells) + " |")
-    summary += ["", "## By day of the week", "", "| Day | Contributions |", "| --- | ---: |"]
+    summary += [
+        "", "## Weekly rhythm", "",
+        "Each row combines the same weekday across the full profile calendar.", "",
+        "| Day | Contributions |", "| --- | ---: |",
+    ]
     names = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
     summary.extend(f"| {name} | {count:,} |" for name, count in zip(names, counts))
-    summary += ["", "Each row combines the same weekday across the full calendar. "
-                "GitHub counts several kinds of activity, including commits, pull requests and reviews. "
-                "These numbers do not measure hours worked or project impact.", ""]
-    summary += ["## Profile snapshot", "",
-                "These counters describe the visible profile across its full history.", "",
-                "| Metric | Count |", "| --- | ---: |"]
+    summary += [
+        "", "## Account snapshot", "",
+        "These counts reflect the account at refresh time, regardless of the calendar dates above.", "",
+        "| Metric | Count |", "| --- | ---: |",
+    ]
     summary.extend(f"| {label} | {profile[key]:,} |" for key, label in PROFILE.items())
-    summary.extend(["", f"[Back to the profile](https://github.com/{LOGIN})", ""])
+    summary.extend(["", f"[Back to my profile]({root}) · [How to read the charts]({guide})", ""])
     return "\n".join(summary)
 
 

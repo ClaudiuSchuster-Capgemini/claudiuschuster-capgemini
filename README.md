@@ -2,23 +2,26 @@
 
 ## Hi there 🫰🌈
 
-I’m `Claudiu` — human being from planet Earth.
+I’m `Claudiu` — a human being from planet Earth and a generalist at heart.
 
-I’m a generalist at heart. I like following a click all the way from the button on the screen to the infrastructure behind it. Sometimes the best thing I can do for the person clicking it is automate that step.
+I like tracing a click from the screen all the way to the infrastructure behind it.<br>
+Sometimes the most useful thing I can do is make that click unnecessary.
 
-As a **Security Architect at Capgemini**, I help teams build cloud systems they can understand, trust and run day to day.
+As a **Security Architect at Capgemini**, I help teams design cloud systems they can understand, secure and operate with confidence.
+
+[My projects on OSS-OO](https://oss-oo.io/ClaudiuSchuster) · [Personal GitHub profile](https://github.com/ClaudiuSchuster)
 
 ## My GitHub activity
 
-Most of my work happens in private repositories. GitHub shares those contributions as anonymous counts.<br>
+Most of my work is private. GitHub can include those contributions as anonymous counts.<br>
 The breakdown by type covers only the work GitHub makes visible.
 
 <p align="center">
-  <img width="410" src="https://raw.githubusercontent.com/claudiuschuster-capgemini/claudiuschuster-capgemini/refs/heads/oss-oo/profile-figures/mix.svg" alt="Contributions shared as anonymous counts and other contributions">
+  <img width="410" src="https://raw.githubusercontent.com/claudiuschuster-capgemini/claudiuschuster-capgemini/refs/heads/oss-oo/profile-figures/mix.svg" alt="Contribution total and the share from private and internal repositories, when available">
   <img width="410" src="https://raw.githubusercontent.com/claudiuschuster-capgemini/claudiuschuster-capgemini/refs/heads/oss-oo/profile-figures/rhythm.svg" alt="Contributions by weekday and number of active days">
   <img width="410" src="https://raw.githubusercontent.com/claudiuschuster-capgemini/claudiuschuster-capgemini/refs/heads/oss-oo/profile-figures/work.svg" alt="Visible commits, pull requests, issues, reviews and repositories created">
   <img width="410" src="https://raw.githubusercontent.com/claudiuschuster-capgemini/claudiuschuster-capgemini/refs/heads/oss-oo/profile-figures/pulse.svg" alt="Contribution trend over the last four weeks">
-  <img width="828" src="https://raw.githubusercontent.com/claudiuschuster-capgemini/claudiuschuster-capgemini/refs/heads/oss-oo/profile-figures/year.svg" alt="Contribution totals for the last twelve calendar months">
+  <img width="828" src="https://raw.githubusercontent.com/claudiuschuster-capgemini/claudiuschuster-capgemini/refs/heads/oss-oo/profile-figures/year.svg" alt="Contributions by month, including the current month to date">
 </p>
 
-[Yearly comparisons and detailed statistics](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/tree/oss-oo/profile-figures) · [How the charts work](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/docs/activity.md)
+[Activity report and yearly comparisons](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/tree/oss-oo/profile-figures) · [How to read the charts](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/docs/activity.md) · [MIT License](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/LICENSE)
