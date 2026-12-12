@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="258" viewBox="0 0 410 258"
   role="img" aria-labelledby="mix-title mix-desc">
   <title id="mix-title">Contribution mix</title>
-  <desc id="mix-desc">7 Dec 2025 – 12 Dec 2026. Total 29. Private and internal 24. Other 5.</desc>
+  <desc id="mix-desc">7 Dec 2025 – 12 Dec 2026. Total 30. Private and internal 24. Other 6.</desc>
   <defs>
     <radialGradient id="mix-sky" cx="90%" cy="0%" r="80%">
       <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
@@ -22,16 +22,16 @@
   </g>
   <path d="M22 72.5H388" stroke="#2b465f"/>
   <circle cx="102" cy="165" r="58" stroke="url(#mix-signal)" stroke-width="15" fill="none"/>
-  <path d="M102 107A58 58 0 0 0 50.75630142 137.83231044" stroke="#b8a2ff" stroke-width="15" fill="none"/>
-  <text x="102" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="31" font-weight="700" fill="#f3f8ff">29</text>
+  <path d="M102 107A58 58 0 0 0 46.83872205 147.07701433" stroke="#b8a2ff" stroke-width="15" fill="none"/>
+  <text x="102" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="31" font-weight="700" fill="#f3f8ff">30</text>
   <text x="102" y="187" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#adc3d9">TOTAL</text>
   <path d="M200 165.5H386" stroke="#2b465f"/>
   <rect x="200" y="107" width="9" height="9" rx="2" fill="#53ead4"/>
   <text x="217" y="116" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#f3f8ff">Private &amp; internal</text>
   <text x="199" y="146" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" fill="#53ead4">24</text>
-  <text x="386" y="145" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="400" fill="#adc3d9">82.8%</text>
+  <text x="386" y="145" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="400" fill="#adc3d9">80%</text>
   <rect x="200" y="176" width="9" height="9" rx="2" fill="#b8a2ff"/>
   <text x="217" y="185" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#f3f8ff">Other</text>
-  <text x="199" y="215" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" fill="#b8a2ff">5</text>
-  <text x="386" y="214" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="400" fill="#adc3d9">17.2%</text>
+  <text x="199" y="215" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" fill="#b8a2ff">6</text>
+  <text x="386" y="214" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="400" fill="#adc3d9">20%</text>
 </svg>
