@@ -141,8 +141,19 @@ class TestProfile(unittest.TestCase):
         self.assertIn("(https://oss-oo.io/ClaudiuSchuster)", page)
         self.assertIn("(https://github.com/ClaudiuSchuster)", page)
         base = "https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini"
-        self.assertIn(f"({base}/tree/oss-oo/profile-figures)", page)
+        self.assertIn(f"({base}/blob/main/figures/README.md)", page)
         self.assertIn(f"({base}/blob/main/docs/activity.md)", page)
+
+    def test_charts_live_on_main(self):
+        page = (ROOT / "README.md").read_text()
+        workflow = (ROOT / ".github/workflows/profile.yml").read_text()
+        self.assertIn("paths-ignore:", workflow)
+        self.assertIn("'figures/**'", workflow)
+        for chart in ("mix", "rhythm", "pulse", "work", "year"):
+            self.assertIn(f'src="figures/{chart}.svg"', page)
+            self.assertTrue((ROOT / "figures" / f"{chart}.svg").is_file())
+        self.assertTrue((ROOT / "figures/README.md").is_file())
+        self.assertNotIn("/refs/heads/", page)
 
     def test_documentation_and_license(self):
         page = (ROOT / "README.md").read_text()

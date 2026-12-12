@@ -12,7 +12,7 @@ from unittest.mock import patch
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts/publish.py"
-FIGURES = "refs/heads/oss-oo/profile-figures"
+MAIN = "refs/heads/main"
 FILES = ("README.md", "mix.svg", "rhythm.svg", "work.svg", "pulse.svg", "year.svg")
 
 
@@ -38,11 +38,16 @@ class PublishTest(unittest.TestCase):
         git(root, "init", "-q", "--bare", "-b", "main", str(self.remote))
         git(root, "init", "-q", "-b", "main", str(self.seed))
         (self.seed / "README.md").write_text("Original profile\n")
-        git(self.seed, "add", "README.md")
+        (self.seed / "docs").mkdir()
+        (self.seed / "docs/note").write_text("Keep the whole subtree")
+        (self.seed / "read me").symlink_to("README.md")
+        (self.seed / "tool").write_text("Keep executable")
+        (self.seed / "tool").chmod(0o755)
+        git(self.seed, "add", ".")
         git(self.seed, "commit", "-qm", "Initial profile")
         git(self.seed, "push", "-q", str(self.remote), "main")
         self.main = git(self.remote, "rev-parse", "main")
-        git(root, "clone", "-q", "--no-local", str(self.remote), str(self.checkout))
+        git(root, "clone", "-q", "--no-local", "--depth=1", str(self.remote), str(self.checkout))
         self.output = root / "output"
         self.output.mkdir()
         self.namespace = runpy.run_path(str(SCRIPT))
@@ -67,65 +72,79 @@ class PublishTest(unittest.TestCase):
         self.assertEqual((self.checkout / "README.md").read_text(), "Unstaged\n")
         self.assertEqual((self.checkout / "local.txt").read_text(), "Keep\n")
 
-    def publish(self, after_commit=None):
+    def publish(self, expected=None, after_commit=None, before_push=None):
         publish = self.namespace["publish"]
         self.commands = []
 
         def observed(*args, **kwargs):
             self.commands.append(args[0])
+            if args[0] == "push" and before_push:
+                before_push()
             result = self.namespace["git"](*args, **kwargs)
             if args[0] == "commit-tree" and after_commit:
                 after_commit()
             return result
 
         with patch.dict(publish.__globals__, git=observed), redirect_stdout(io.StringIO()):
-            return publish(self.output, self.main)
+            return publish(self.output, self.main if expected is None else expected)
 
-    def assert_tip(self, commit):
-        self.assertEqual(git(self.remote, "rev-parse", FIGURES), commit)
-        self.assertEqual(git(self.remote, "rev-parse", "main"), self.main)
-        paths = git(self.remote, "ls-tree", "-r", "--name-only", commit).splitlines()
+    def assert_tip(self, commit, parent):
+        self.assertEqual(git(self.remote, "show-ref"), f"{commit} {MAIN}")
+        self.assertEqual(git(self.remote, "rev-list", "--parents", "-1", commit), f"{commit} {parent}")
+        paths = git(self.remote, "ls-tree", "-r", "--name-only", commit + ":figures").splitlines()
         self.assertCountEqual(paths, FILES)
         for path in paths:
             blob = git(self.checkout, "hash-object", "--no-filters", str(self.output / path))
-            self.assertEqual(git(self.remote, "rev-parse", f"{commit}:{path}"), blob)
+            self.assertEqual(git(self.remote, "rev-parse", f"{commit}:figures/{path}"), blob)
+        # Compare all other blobs, subtrees, executable bits and symlinks.
+        self.assertEqual(git(self.remote, "diff", "--raw", self.main, commit, "--", ".", ":(exclude)figures/"), "")
 
     def test_initial_publish_no_change_and_fast_forward(self):
         first = self.publish()
-        self.assert_tip(first)
-        self.assertEqual(git(self.remote, "rev-list", "--parents", "-1", first), first)
-        self.assertEqual(self.publish(), first)
-        self.assertNotIn("commit-tree", self.commands)
-        self.assertNotIn("push", self.commands)
-        self.assert_tip(first)
-
-        (self.output / "README.md").write_text("Updated figures\n")
-        second = self.publish()
-        self.assert_tip(second)
-        self.assertEqual(git(self.remote, "rev-list", "--parents", "-1", second), f"{second} {first}")
-        self.assertEqual(self.publish(), second)
+        self.assert_tip(first, self.main)
+        self.assertEqual(self.publish(first), first)
         self.assertNotIn("commit-tree", self.commands)
         self.assertNotIn("push", self.commands)
 
-    def test_unexpected_files_in_output_and_on_remote(self):
-        stray = self.output / "foreign.txt"
-        stray.write_text("Keep out of publication\n")
+        (self.output / "pulse.svg").write_text("Updated figure\n")
+        second = self.publish(first)
+        self.assert_tip(second, first)
+        self.assertEqual(git(self.remote, "diff", "--name-only", first, second), "figures/pulse.svg")
+        self.assertEqual(self.publish(second), second)
+        self.assertNotIn("commit-tree", self.commands)
+        self.assertNotIn("push", self.commands)
+
+    def test_unexpected_files_in_output(self):
+        (self.output / "foreign.txt").write_text("Keep out of publication\n")
         with self.assertRaisesRegex(ValueError, "Unexpected output files"):
             self.publish()
         self.assertFalse(self.commands)
-        stray.unlink()
-        self.publish()
-        git(self.seed, "fetch", "-q", str(self.remote), FIGURES)
-        git(self.seed, "checkout", "-q", "--detach", "FETCH_HEAD")
-        (self.seed / stray.name).write_text("Do not overwrite\n")
-        git(self.seed, "add", stray.name)
-        git(self.seed, "commit", "-qm", "Independent change")
-        git(self.seed, "push", "-q", str(self.remote), "HEAD:" + FIGURES)
-        before = git(self.remote, "show-ref")
-        with self.assertRaisesRegex(ValueError, "Unrecognized contents"):
-            self.publish()
-        self.assertNotIn("push", self.commands)
-        self.assertEqual(git(self.remote, "show-ref"), before)
+
+    def test_rejects_foreign_paths_and_symlinks_in_main(self):
+        first = self.publish()
+        git(self.seed, "pull", "-q", "--ff-only", str(self.remote), "main")
+        folder = self.seed / "figures"
+        for case in ("foreign", "symlink", "directory link"):
+            with self.subTest(case=case):
+                if case == "foreign":
+                    (folder / "someone-else.txt").write_text("Leave this alone")
+                elif case == "symlink":
+                    (folder / "someone-else.txt").unlink()
+                    (folder / "year.svg").unlink()
+                    (folder / "year.svg").symlink_to("../README.md")
+                else:
+                    folder.rename(self.seed / "archive")
+                    folder.symlink_to("archive")
+                git(self.seed, "add", "-A")
+                git(self.seed, "commit", "-qm", "Independent edit")
+                git(self.seed, "push", "-q", str(self.remote), "main")
+                git(self.checkout, "fetch", "-q", "--depth=1", "origin", MAIN)
+                current = git(self.checkout, "rev-parse", "FETCH_HEAD")
+                self.assertNotEqual(first, current)
+                with self.assertRaisesRegex(ValueError, "figures"):
+                    self.publish(current)
+                self.assertNotIn("push", self.commands)
+                self.assertEqual(git(self.remote, "show-ref"), f"{current} {MAIN}")
 
     def test_missing_empty_oversized_and_symlink_outputs(self):
         path = self.output / "pulse.svg"
@@ -146,9 +165,6 @@ class PublishTest(unittest.TestCase):
         self.assertEqual(git(self.remote, "show-ref"), self.main + " refs/heads/main")
 
     def test_changed_main_before_and_during_publication(self):
-        first = self.publish()
-        (self.output / "README.md").write_text("Stale figures\n")
-
         def advance_main():
             git(self.seed, "commit", "--allow-empty", "-qm", "Independent profile edit")
             git(self.seed, "push", "-q", str(self.remote), "main")
@@ -160,8 +176,27 @@ class PublishTest(unittest.TestCase):
             self.publish()
         self.assertNotIn("commit-tree", self.commands)
         self.assertNotIn("push", self.commands)
-        self.assertEqual(git(self.remote, "rev-parse", FIGURES), first)
         self.assertEqual(git(self.remote, "rev-parse", "main"), git(self.seed, "rev-parse", "main"))
+
+    def test_rewind_between_final_read_and_push(self):
+        first = self.publish()
+        (self.output / "README.md").write_text("Obsolete update")
+
+        def rewind():
+            # The proposed commit is still a descendant of the rewound tip.
+            # Only an exact comparison on push can reject it.
+            git(self.remote, "update-ref", MAIN, self.main, first)
+
+        with self.assertRaises(subprocess.CalledProcessError):
+            self.publish(first, before_push=rewind)
+        self.assertIn("push", self.commands)
+        self.assertEqual(git(self.remote, "show-ref"), f"{self.main} {MAIN}")
+
+    def test_figure_only_push_is_ignored(self):
+        workflow = (SCRIPT.parents[1] / ".github/workflows/profile.yml").read_text()
+        self.assertIn("  push:\n    branches: [main]\n    paths-ignore:\n      - 'figures/**'", workflow)
+        self.assertIn("github.ref == 'refs/heads/main'", workflow)
+        self.assertIn('--main "$GITHUB_SHA"', workflow)
 
 
 if __name__ == "__main__":

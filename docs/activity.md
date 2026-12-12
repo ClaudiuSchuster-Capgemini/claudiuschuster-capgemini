@@ -1,6 +1,6 @@
 # Reading my GitHub activity
 
-[Claudiu Schuster](https://github.com/claudiuschuster-capgemini) · [Activity report](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/tree/oss-oo/profile-figures) · [Refresh history](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/actions/workflows/profile.yml)
+[Claudiu Schuster](https://github.com/claudiuschuster-capgemini) · [Activity report](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/figures/README.md) · [Refresh history](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/actions/workflows/profile.yml)
 
 The calendar answers **when** I contributed. GitHub can include work in private and internal repositories without revealing the projects behind it. The category counts answer a narrower question about the **kinds of work** visible to the workflow.
 
@@ -20,7 +20,7 @@ An **active day** has at least one contribution. Counts describe activity on thi
 
 ## Comparing time periods
 
-The [activity report](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/tree/oss-oo/profile-figures) gives the underlying figures in text.
+The [activity report](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/figures/README.md) gives the underlying figures in text.
 
 - **Profile calendar.** GitHub supplies the dates. Its calendar can span more than 365 days and touch 13 months. The report lists each month it touches, including partial months.
 - **Rolling totals.** The 7, 28, 90, 180 and 365-day rows all end on the same date. The windows overlap.
@@ -31,13 +31,13 @@ GitHub explains [which contributions count](https://docs.github.com/en/account-a
 
 ## How the figures are published
 
-The [workflow](../.github/workflows/profile.yml) runs after a push to `main`, on request and on a daily schedule at 05:41 UTC. A queued run can start later.
+The [workflow](../.github/workflows/profile.yml) runs on request, after source changes on `main` and on a daily schedule at 05:41 UTC. A queued run can start later.
 
 1. [Read the counts](../scripts/activity.py). The query checks the account name and ID, then reads calendar dates, contribution counts and account totals. It requests no project names, issue titles, commit messages or repository contents.
 2. [Draw the charts](../scripts/charts.py). After checking for missing dates and reconciling daily counts with the calendar total, the runner builds five SVGs and the text report. No external statistics service receives the data.
-3. [Publish changes](../scripts/publish.py). The job uses GitHub’s temporary repository token to update the figures branch only when the output changes. Keeping these commits off `main` avoids counting routine refreshes as profile edits.
+3. [Publish changes](../scripts/publish.py). The job uses GitHub’s temporary repository token to commit changed files in [`figures/`](../figures/) on `main`. Updates that touch only this directory do not trigger another run. If `main` has moved, the job leaves that revision alone.
 
-The figures and their history are public. Changing profile visibility later does not remove previously published counts. A failed data check leaves the last successful report in place.
+The [refresh commits](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/commits/main/figures) are part of the public project history and may count towards my profile activity. Each report reflects the data GitHub returned before that update. Changing profile visibility later does not remove previously published counts. A failed data check leaves the last successful report in place.
 
 <details>
 <summary>Testing and maintenance</summary>

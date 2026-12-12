@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths-ignore:
+      - 'figures/**'
 
 permissions:
   contents: write
@@ -37,7 +39,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 -IB scripts/activity.py "$RUNNER_TEMP/figures"
 
-      - name: Update the figures branch only
+      - name: Update figures/ on the current main revision
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
