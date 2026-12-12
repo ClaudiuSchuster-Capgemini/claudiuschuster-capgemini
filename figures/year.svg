@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="266" viewBox="0 0 828 266"
+  role="img" aria-labelledby="year-title year-desc">
+  <title id="year-title">Monthly contributions</title>
+  <desc id="year-desc">1 Jan 2026 – 12 Dec 2026. Total 32. 7 active days. Jan 2026 0. Feb 2026 0. Mar 2026 0. Apr 2026 0. May 2026 0. Jun 2026 0. Jul 2026 0. Aug 2026 0. Sep 2026 0. Oct 2026 0. Nov 2026 0. Dec 2026 32.</desc>
+  <defs>
+    <radialGradient id="year-sky" cx="92%" cy="0%" r="80%">
+      <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
+    </radialGradient>
+    <linearGradient id="year-bar" x2="0" y2="1">
+      <stop stop-color="#53ead4"/><stop offset="1" stop-color="#66caff"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="827" height="265" rx="15" fill="url(#year-sky)" stroke="#284561"/>
+  <g transform="translate(756 41) rotate(-23)" aria-hidden="true">
+    <ellipse rx="48" ry="12" stroke="#487993" fill="none"/>
+    <ellipse rx="32" ry="21" stroke="#355671" fill="none"/>
+    <circle cx="32" cy="-9" r="3" fill="#53ead4"/>
+    <circle cx="-32" r="2.5" fill="#b8a2ff"/>
+    <path d="M0-13Q1-1 12 0Q1 1 0 13Q-1 1-12 0Q-1-1 0-13Z" fill="#66caff"/>
+  </g>
+  <text x="24" y="36" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#f3f8ff">Monthly contributions</text>
+  <text x="25" y="62" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" fill="#adc3d9">1 Jan 2026 – 12 Dec 2026</text>
+  <text x="465" y="37" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" fill="#53ead4">32</text>
+  <text x="465" y="62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#adc3d9">total</text>
+  <text x="625" y="37" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" fill="#b8a2ff">7</text>
+  <text x="625" y="62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#adc3d9">active days</text>
+  <path d="M24 82.5H804M545.5 22V62" stroke="#2b465f"/>
+  <path d="M24 119.5H804M24 166.5H804" stroke="#294259" stroke-dasharray="2 5"/>
+  <path d="M24 214.5H804" stroke="#48647d"/>
+  <text x="51" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Jan</text>
+  <text x="51" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="117" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Feb</text>
+  <path d="M84 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="117" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="183" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Mar</text>
+  <path d="M150 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="183" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="249" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Apr</text>
+  <path d="M216 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="249" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="315" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">May</text>
+  <path d="M282 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="315" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="381" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Jun</text>
+  <path d="M348 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="381" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="447" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Jul</text>
+  <path d="M414 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="447" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="513" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Aug</text>
+  <path d="M480 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="513" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="579" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Sep</text>
+  <path d="M546 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="579" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="645" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Oct</text>
+  <path d="M612 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="645" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="711" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Nov</text>
+  <path d="M678 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <text x="711" y="204" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#adc3d9">0</text>
+  <text x="777" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Dec</text>
+  <path d="M744 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
+  <rect x="760" y="120.00000" width="34" height="94.00000" rx="5.00000" fill="url(#year-bar)"/>
+  <text x="777" y="110" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#f3f8ff">32</text>
+</svg>
