@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="258" viewBox="0 0 410 258"
+  role="img" aria-labelledby="work-title work-desc">
+  <title id="work-title">Visible work</title>
+  <desc id="work-desc">7 Dec 2025 – 12 Dec 2026. Counts reported by GitHub. Commits 2. Pull requests 0. Issues 0. Reviews 0. Repositories created 1.</desc>
+  <defs>
+    <radialGradient id="work-sky" cx="90%" cy="0%" r="80%">
+      <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
+    </radialGradient>
+    <linearGradient id="work-signal" x2="0" y2="1">
+      <stop stop-color="#53ead4"/><stop offset="1" stop-color="#66caff"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="409" height="257" rx="15" fill="url(#work-sky)" stroke="#284561"/>
+  <text x="22" y="34" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#f3f8ff">Visible work</text>
+  <text x="23" y="55" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">7 Dec 2025 – 12 Dec 2026</text>
+  <g transform="translate(353 36) rotate(-23)" aria-hidden="true">
+    <ellipse rx="37" ry="10" stroke="#487993" fill="none"/>
+    <ellipse rx="24" ry="17" stroke="#355671" fill="none"/>
+    <circle cx="23" cy="-7.8" r="2.6" fill="#53ead4"/>
+    <circle cx="-24" r="2" fill="#b8a2ff"/>
+    <path d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10Z" fill="#66caff"/>
+  </g>
+  <path d="M22 72.5H388" stroke="#2b465f"/>
+  <g transform="translate(34 98)" aria-hidden="true" color="#53ead4" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="4.3"/><path d="M-10 0H-4.3M4.3 0H10"/></g>
+  <text x="57" y="103" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#f3f8ff">Commits</text>
+  <rect x="215" y="95" width="102" height="6" rx="3" fill="#21384e"/>
+  <rect x="215" y="95" width="102.00000" height="6" rx="3" fill="#53ead4"/>
+  <text x="386" y="104" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#53ead4">2</text>
+  <g transform="translate(34 131)" aria-hidden="true" color="#66caff" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="-6" cy="-6" r="2"/><circle cx="-6" cy="6" r="2"/><circle cx="6" cy="6" r="2"/><path d="M-6-4V4M6 4V-2Q6-6 2-6H0M3-9L0-6 3-3"/></g>
+  <text x="57" y="136" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#adc3d9">Pull requests</text>
+  <rect x="215" y="128" width="102" height="6" rx="3" fill="#21384e"/>
+  <text x="386" y="137" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#adc3d9">0</text>
+  <g transform="translate(34 164)" aria-hidden="true" color="#b8a2ff" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="8"/><circle r="1.5" fill="currentColor"/></g>
+  <text x="57" y="169" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#adc3d9">Issues</text>
+  <rect x="215" y="161" width="102" height="6" rx="3" fill="#21384e"/>
+  <text x="386" y="170" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#adc3d9">0</text>
+  <g transform="translate(34 197)" aria-hidden="true" color="#66caff" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-8-7H8V5H0L-5 9V5H-8ZM-4-1L-1 2 4-3"/></g>
+  <text x="57" y="202" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#adc3d9">Reviews</text>
+  <rect x="215" y="194" width="102" height="6" rx="3" fill="#21384e"/>
+  <text x="386" y="203" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#adc3d9">0</text>
+  <g transform="translate(34 230)" aria-hidden="true" color="#53ead4" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-7 6V-5Q-7-8-4-8H6V3H-4Q-7 3-7 6Q-7 8-4 8H6V3M-3-3H2M-.5-5.5V-.5"/></g>
+  <text x="57" y="235" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#f3f8ff">Repositories created</text>
+  <rect x="215" y="227" width="102" height="6" rx="3" fill="#21384e"/>
+  <rect x="215" y="227" width="51.00000" height="6" rx="3" fill="#53ead4"/>
+  <text x="386" y="236" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#53ead4">1</text>
+</svg>
