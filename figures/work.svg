@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="258" viewBox="0 0 410 258"
   role="img" aria-labelledby="work-title work-desc">
   <title id="work-title">Visible work</title>
-  <desc id="work-desc">7 Dec 2025 – 12 Dec 2026. Counts reported by GitHub. Commits 6. Pull requests 0. Issues 0. Reviews 0. Repositories created 1.</desc>
+  <desc id="work-desc">7 Dec 2025 – 12 Dec 2026. Counts reported by GitHub. Commits 13. Pull requests 0. Issues 0. Reviews 0. Repositories created 1.</desc>
   <defs>
     <radialGradient id="work-sky" cx="90%" cy="0%" r="80%">
       <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
@@ -25,7 +25,7 @@
   <text x="57" y="103" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#f3f8ff">Commits</text>
   <rect x="215" y="95" width="102" height="6" rx="3" fill="#21384e"/>
   <rect x="215" y="95" width="102.00000" height="6" rx="3" fill="#53ead4"/>
-  <text x="386" y="104" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#53ead4">6</text>
+  <text x="386" y="104" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#53ead4">13</text>
   <g transform="translate(34 131)" aria-hidden="true" color="#66caff" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="-6" cy="-6" r="2"/><circle cx="-6" cy="6" r="2"/><circle cx="6" cy="6" r="2"/><path d="M-6-4V4M6 4V-2Q6-6 2-6H0M3-9L0-6 3-3"/></g>
   <text x="57" y="136" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#adc3d9">Pull requests</text>
   <rect x="215" y="128" width="102" height="6" rx="3" fill="#21384e"/>
@@ -41,6 +41,6 @@
   <g transform="translate(34 230)" aria-hidden="true" color="#53ead4" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-7 6V-5Q-7-8-4-8H6V3H-4Q-7 3-7 6Q-7 8-4 8H6V3M-3-3H2M-.5-5.5V-.5"/></g>
   <text x="57" y="235" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#f3f8ff">Repositories created</text>
   <rect x="215" y="227" width="102" height="6" rx="3" fill="#21384e"/>
-  <rect x="215" y="227" width="17.00000" height="6" rx="3" fill="#53ead4"/>
+  <rect x="215" y="227" width="7.84615" height="6" rx="3" fill="#53ead4"/>
   <text x="386" y="236" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#53ead4">1</text>
 </svg>
