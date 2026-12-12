@@ -1,49 +1,68 @@
-# Contribution calendar
+# GitHub activity · Claudiu Schuster
 
-2025-12-07 through 2026-12-12 · GitHub profile calendar
+[Profile](https://github.com/claudiuschuster-capgemini) · [How to read the charts](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/docs/activity.md) · [Calendar years](#calendar-years)
 
-- Contributions shown by GitHub — 31
-- Active days — 7
-- Contributions in the most recent 28 days — 31
-- Private and internal contributions shared as counts — 24
-- Other contributions — 7
+**Profile calendar** · 2025-12-07 through 2026-12-12
+
+| Contributions | Active days | Peak in one day |
+| ---: | ---: | ---: |
+| 32 | 7 | 14 |
+
+GitHub includes **24** private and internal contributions as anonymous counts. The remaining **8** appear as **Other** in the chart.
 
 ## Visible work
 
-GitHub shares private activity as a count. Only the categories GitHub reports are listed below. They may not add up to the calendar total.
+GitHub reports each category separately. Anonymous contributions count towards the calendar total without being assigned to a category.
 
 | Category | Contributions | Distinct repositories |
 | --- | ---: | ---: |
-| Commits | 5 | 1 |
+| Commits | 6 | 1 |
 | Pull requests | 0 | 0 |
 | Reviews | 0 | 0 |
 | Issues | 0 | 0 |
 | Repositories created | 1 | — |
 
-A repository can appear in more than one category.
+A repository can appear in more than one category. The last row counts repositories themselves.
 
-## Pace
+## Calendar years
+
+Each year uses UTC dates from January through December. The current year is in progress. A dash means GitHub provides no separate private count.
+
+| Year | All contributions | Private and internal |
+| --- | ---: | ---: |
+| 2026 | 32 | 24 |
+
+### Visible contributions by year
+
+| Year | Commits | Pull requests | Reviews | Issues | Repositories created |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2026 | 6 | 0 | 0 | 0 | 1 |
+
+## Recent activity
+
+Each period ends on 2026-12-12. An active day has at least one contribution.
+
+| Period | Contributions | Active days |
+| --- | ---: | ---: |
+| 7 days | 20 | 4 |
+| 28 days | 32 | 7 |
+| 90 days | 32 | 7 |
+| 180 days | 32 | 7 |
+| 365 days | 32 | 7 |
+
+Across the full profile calendar
 
 - Active weeks (Monday through Sunday) — 2
 - Longest run of consecutive active days — 3
-- Consecutive active days ending on the last calendar date — 1
-- Highest daily count — 14
+- Consecutive active days through 2026-12-12 — 1
 
-| Window ending on the last date | Contributions | Active days |
-| --- | ---: | ---: |
-| 7 days | 19 | 4 |
-| 28 days | 31 | 7 |
-| 90 days | 31 | 7 |
-| 180 days | 31 | 7 |
-| 365 days | 31 | 7 |
+## Monthly contributions
 
-## By month
-
-The first and last months may be partial.
+The chart shows the latest twelve calendar months. This table includes every month the profile calendar touches. The first and last months may be partial.
 
 | Month | Contributions | Active days |
 | --- | ---: | ---: |
-| 2026-12 | 31 | 7 |
+| 2026-12 | 32 | 7 |
 | 2026-11 | 0 | 0 |
 | 2026-10 | 0 | 0 |
 | 2026-09 | 0 | 0 |
@@ -57,15 +76,9 @@ The first and last months may be partial.
 | 2026-01 | 0 | 0 |
 | 2025-12 | 0 | 0 |
 
-## Calendar years
+## Weekly rhythm
 
-GitHub contribution years, using UTC year boundaries. Category counts cover visible work only.
-
-| Year | Total | Private and internal | Commits | Pull requests | Reviews | Issues | Repos created |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026 | 31 | 24 | 5 | 0 | 0 | 0 | 1 |
-
-## By day of the week
+Each row combines the same weekday across the full profile calendar.
 
 | Day | Contributions |
 | --- | ---: |
@@ -74,14 +87,12 @@ GitHub contribution years, using UTC year boundaries. Category counts cover visi
 | Wednesday | 10 |
 | Thursday | 3 |
 | Friday | 0 |
-| Saturday | 3 |
+| Saturday | 4 |
 | Sunday | 0 |
 
-Each row combines the same weekday across the full calendar. GitHub counts several kinds of activity, including commits, pull requests and reviews. These numbers do not measure hours worked or project impact.
+## Account snapshot
 
-## Profile snapshot
-
-These counters describe the visible profile across its full history.
+These counts reflect the account at refresh time, regardless of the calendar dates above.
 
 | Metric | Count |
 | --- | ---: |
@@ -96,4 +107,4 @@ These counters describe the visible profile across its full history.
 | Followers | 0 |
 | Following | 1 |
 
-[Back to the profile](https://github.com/claudiuschuster-capgemini)
+[Back to my profile](https://github.com/claudiuschuster-capgemini) · [How to read the charts](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/docs/activity.md)
