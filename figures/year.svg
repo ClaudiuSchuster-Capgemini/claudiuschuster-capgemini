@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="828" height="266" viewBox="0 0 828 266"
   role="img" aria-labelledby="year-title year-desc">
   <title id="year-title">Monthly contributions</title>
-  <desc id="year-desc">1 Jan 2026 – 13 Dec 2026. Total 46. 8 active days. Jan 2026 0. Feb 2026 0. Mar 2026 0. Apr 2026 0. May 2026 0. Jun 2026 0. Jul 2026 0. Aug 2026 0. Sep 2026 0. Oct 2026 0. Nov 2026 0. Dec 2026 46.</desc>
+  <desc id="year-desc">1 Jan 2026 – 13 Dec 2026. Total 47. 8 active days. Jan 2026 0. Feb 2026 0. Mar 2026 0. Apr 2026 0. May 2026 0. Jun 2026 0. Jul 2026 0. Aug 2026 0. Sep 2026 0. Oct 2026 0. Nov 2026 0. Dec 2026 47.</desc>
   <defs>
     <radialGradient id="year-sky" cx="92%" cy="0%" r="80%">
       <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
@@ -20,7 +20,7 @@
   </g>
   <text x="24" y="36" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#f3f8ff">Monthly contributions</text>
   <text x="25" y="62" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" fill="#adc3d9">1 Jan 2026 – 13 Dec 2026</text>
-  <text x="465" y="37" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" fill="#53ead4">46</text>
+  <text x="465" y="37" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" fill="#53ead4">47</text>
   <text x="465" y="62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#adc3d9">total</text>
   <text x="625" y="37" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" fill="#b8a2ff">8</text>
   <text x="625" y="62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#adc3d9">active days</text>
@@ -62,5 +62,5 @@
   <text x="777" y="244" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#adc3d9">Dec</text>
   <path d="M744 99V214" stroke="#20364d" stroke-dasharray="2 6"/>
   <rect x="760" y="120.00000" width="34" height="94.00000" rx="5.00000" fill="url(#year-bar)"/>
-  <text x="777" y="110" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#f3f8ff">46</text>
+  <text x="777" y="110" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#f3f8ff">47</text>
 </svg>

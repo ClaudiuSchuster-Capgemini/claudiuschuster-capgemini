@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="258" viewBox="0 0 410 258"
   role="img" aria-labelledby="pulse-title pulse-desc">
   <title id="pulse-title">Last 28 days</title>
-  <desc id="pulse-desc">16 Nov 2026 – 13 Dec 2026. Daily contributions. 46 contributions, 8 active days, daily peak 14. Week 1 0. Week 2 0. Week 3 12. Week 4 34.</desc>
+  <desc id="pulse-desc">16 Nov 2026 – 13 Dec 2026. Daily contributions. 47 contributions, 8 active days, daily peak 14. Week 1 0. Week 2 0. Week 3 12. Week 4 35.</desc>
   <defs>
     <radialGradient id="pulse-sky" cx="90%" cy="0%" r="80%">
       <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
@@ -22,7 +22,7 @@
   </g>
   <path d="M22 72.5H388" stroke="#2b465f"/>
   <defs><linearGradient id="pulse-light" gradientUnits="userSpaceOnUse" y1="126" y2="214" x2="0"><stop stop-color="#53ead4" stop-opacity=".36"/><stop offset="1" stop-color="#66caff" stop-opacity=".025"/></linearGradient></defs>
-  <text x="23" y="99" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#f3f8ff">46 contributions</text>
+  <text x="23" y="99" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#f3f8ff">47 contributions</text>
   <text x="236" y="99" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#53ead4">8 active days</text>
   <text x="387" y="99" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#b8a2ff">Peak 14</text>
   <path d="M23 126.5H387M23 170.5H387" stroke="#294259" stroke-dasharray="2 5"/>
@@ -34,8 +34,8 @@
   <text x="250.5" y="238" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Week 3</text>
   <path d="M296 116V215" stroke="#254058" stroke-dasharray="2 4"/>
   <text x="341.5" y="238" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Week 4</text>
-  <path d="M29.5 214C36 214 36 214 42.5 214C49 214 49 214 55.5 214C62 214 62 214 68.5 214C75 214 75 214 81.5 214C88 214 88 214 94.5 214C101 214 101 214 107.5 214C114 214 114 214 120.5 214C127 214 127 214 133.5 214C140 214 140 214 146.5 214C153 214 153 214 159.5 214C166 214 166 214 172.5 214C179 214 179 214 185.5 214C192 214 192 214 198.5 214C205 214 205 214 211.5 214C218 214 218 207.714 224.5 207.714C231 207.714 231 157.429 237.5 157.429C244 157.429 244 201.429 250.5 201.429C257 201.429 257 214 263.5 214C270 214 270 214 276.5 214C283 214 283 214 289.5 214C296 214 296 214 302.5 214C309 214 309 126 315.5 126C322 126 322 207.714 328.5 207.714C335 207.714 335 207.714 341.5 207.714C348 207.714 348 214 354.5 214C361 214 361 138.571 367.5 138.571C374 138.571 374 176.286 380.5 176.286V214H29.5Z" fill="url(#pulse-light)"/>
-  <path d="M29.5 214C36 214 36 214 42.5 214C49 214 49 214 55.5 214C62 214 62 214 68.5 214C75 214 75 214 81.5 214C88 214 88 214 94.5 214C101 214 101 214 107.5 214C114 214 114 214 120.5 214C127 214 127 214 133.5 214C140 214 140 214 146.5 214C153 214 153 214 159.5 214C166 214 166 214 172.5 214C179 214 179 214 185.5 214C192 214 192 214 198.5 214C205 214 205 214 211.5 214C218 214 218 207.714 224.5 207.714C231 207.714 231 157.429 237.5 157.429C244 157.429 244 201.429 250.5 201.429C257 201.429 257 214 263.5 214C270 214 270 214 276.5 214C283 214 283 214 289.5 214C296 214 296 214 302.5 214C309 214 309 126 315.5 126C322 126 322 207.714 328.5 207.714C335 207.714 335 207.714 341.5 207.714C348 207.714 348 214 354.5 214C361 214 361 138.571 367.5 138.571C374 138.571 374 176.286 380.5 176.286" fill="none" stroke="url(#pulse-signal)" stroke-width="2.4"/>
+  <path d="M29.5 214C36 214 36 214 42.5 214C49 214 49 214 55.5 214C62 214 62 214 68.5 214C75 214 75 214 81.5 214C88 214 88 214 94.5 214C101 214 101 214 107.5 214C114 214 114 214 120.5 214C127 214 127 214 133.5 214C140 214 140 214 146.5 214C153 214 153 214 159.5 214C166 214 166 214 172.5 214C179 214 179 214 185.5 214C192 214 192 214 198.5 214C205 214 205 214 211.5 214C218 214 218 207.714 224.5 207.714C231 207.714 231 157.429 237.5 157.429C244 157.429 244 201.429 250.5 201.429C257 201.429 257 214 263.5 214C270 214 270 214 276.5 214C283 214 283 214 289.5 214C296 214 296 214 302.5 214C309 214 309 126 315.5 126C322 126 322 207.714 328.5 207.714C335 207.714 335 207.714 341.5 207.714C348 207.714 348 214 354.5 214C361 214 361 138.571 367.5 138.571C374 138.571 374 170 380.5 170V214H29.5Z" fill="url(#pulse-light)"/>
+  <path d="M29.5 214C36 214 36 214 42.5 214C49 214 49 214 55.5 214C62 214 62 214 68.5 214C75 214 75 214 81.5 214C88 214 88 214 94.5 214C101 214 101 214 107.5 214C114 214 114 214 120.5 214C127 214 127 214 133.5 214C140 214 140 214 146.5 214C153 214 153 214 159.5 214C166 214 166 214 172.5 214C179 214 179 214 185.5 214C192 214 192 214 198.5 214C205 214 205 214 211.5 214C218 214 218 207.714 224.5 207.714C231 207.714 231 157.429 237.5 157.429C244 157.429 244 201.429 250.5 201.429C257 201.429 257 214 263.5 214C270 214 270 214 276.5 214C283 214 283 214 289.5 214C296 214 296 214 302.5 214C309 214 309 126 315.5 126C322 126 322 207.714 328.5 207.714C335 207.714 335 207.714 341.5 207.714C348 207.714 348 214 354.5 214C361 214 361 138.571 367.5 138.571C374 138.571 374 170 380.5 170" fill="none" stroke="url(#pulse-signal)" stroke-width="2.4"/>
   <circle cx="224.5" cy="207.714" r="6" fill="#66caff" opacity=".16"/>
   <circle cx="224.5" cy="207.714" r="3" fill="#66caff" stroke="#091625"/>
   <circle cx="237.5" cy="157.429" r="6" fill="#66caff" opacity=".16"/>
@@ -50,6 +50,6 @@
   <circle cx="341.5" cy="207.714" r="3" fill="#66caff" stroke="#091625"/>
   <circle cx="367.5" cy="138.571" r="6" fill="#66caff" opacity=".16"/>
   <circle cx="367.5" cy="138.571" r="3" fill="#66caff" stroke="#091625"/>
-  <circle cx="380.5" cy="176.286" r="6" fill="#66caff" opacity=".16"/>
-  <circle cx="380.5" cy="176.286" r="3" fill="#66caff" stroke="#091625"/>
+  <circle cx="380.5" cy="170" r="6" fill="#66caff" opacity=".16"/>
+  <circle cx="380.5" cy="170" r="3" fill="#66caff" stroke="#091625"/>
 </svg>
