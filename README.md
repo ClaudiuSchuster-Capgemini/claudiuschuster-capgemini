@@ -2,7 +2,7 @@
 
 ## Hi there 🫰🌈
 
-I’m `Claudiu` — a human being from planet Earth and a generalist at heart.
+I’m `Claudiu` — human being from planet Earth and a generalist at heart.
 
 I like tracing a click from the screen all the way to the infrastructure behind it.<br>
 Sometimes the most useful thing I can do is make that click unnecessary.
