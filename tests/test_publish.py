@@ -192,6 +192,19 @@ class PublishTest(unittest.TestCase):
         self.assertIn("push", self.commands)
         self.assertEqual(git(self.remote, "show-ref"), f"{self.main} {MAIN}")
 
+    def test_profile_remote_allows_only_repository_case_changes(self):
+        allowed = self.namespace["is_profile_remote"]
+        for prefix in ("https://github.com/", "git@github.com:"):
+            self.assertTrue(allowed(prefix + "ClaudiuSchuster-Capgemini/claudiuschuster-capgemini.git"))
+            self.assertTrue(allowed(prefix + "claudiuschuster-capgemini/ClaudiuSchuster-Capgemini.git"))
+            for other in ("other/claudiuschuster-capgemini.git",
+                          "claudiuschuster-capgemini/other.git",
+                          "claudiuſchuster-capgemini/claudiuschuster-capgemini.git"):
+                self.assertFalse(allowed(prefix + other))
+        for prefix in ("https://github.com.example/", "https://github.com@other.example/",
+                       "git@other.example:", "other@github.com:", "http://github.com/"):
+            self.assertFalse(allowed(prefix + self.namespace["REPO"] + ".git"))
+
     def test_figure_only_push_is_ignored(self):
         workflow = (SCRIPT.parents[1] / ".github/workflows/profile.yml").read_text()
         self.assertIn("  push:\n    branches: [main]\n    paths-ignore:\n      - 'figures/**'", workflow)

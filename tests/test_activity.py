@@ -62,6 +62,16 @@ class TestProfile(unittest.TestCase):
         with self.assertRaises(ValueError):
             calendar(dict(fixture(), errors=[{"message": "partial"}]))
 
+    def test_profile_display_case_does_not_change_identity(self):
+        data = fixture()
+        user = data["data"]["user"]
+        user["login"] = "ClaudiuSchuster-Capgemini"
+        self.assertEqual(calendar(data), calendar(fixture()))
+        for key, value in (("id", activity["ACCOUNT"].swapcase()),
+                           ("login", None), ("login", "claudiuſchuster-capgemini")):
+            with self.subTest(key=key, value=value), self.assertRaises(ValueError):
+                activity["account"]({"data": {"user": {**user, key: value}}})
+
     def test_bad_values_and_duplicate_day(self):
         for key, n in (("restrictedContributionsCount", 29),
                        ("totalIssueContributions", -1),

@@ -23,23 +23,32 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Read the public profile at this revision
+        id: revision
         run: |
           set -eu
           git init -q
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
           git fetch --no-tags --depth=1 origin refs/heads/main
-          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          current=$(git rev-parse --verify 'FETCH_HEAD^{commit}')
+          if [ "$current" != "$GITHUB_SHA" ]; then
+            echo "main has moved. Skipping this outdated refresh."
+            exit 0
+          fi
           git checkout -q --detach "$GITHUB_SHA"
+          echo "current=true" >> "$GITHUB_OUTPUT"
 
       - name: Run offline checks
+        if: steps.revision.outputs.current == 'true'
         run: python3 -IB -m unittest discover -s tests
 
       - name: Render the contribution calendar
+        if: steps.revision.outputs.current == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -IB scripts/activity.py "$RUNNER_TEMP/figures"
 
       - name: Update figures/ on the current main revision
+        if: steps.revision.outputs.current == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

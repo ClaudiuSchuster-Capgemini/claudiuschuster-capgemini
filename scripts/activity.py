@@ -103,7 +103,8 @@ def account(response):
     if response.get("errors"):
         raise ValueError("Incomplete GraphQL response")
     user = response["data"]["user"]
-    if not user or user["login"] != LOGIN or user["id"] != ACCOUNT:
+    login = user.get("login") if user else None
+    if not isinstance(login, str) or not login.isascii() or login.lower() != LOGIN or user["id"] != ACCOUNT:
         raise ValueError("Unexpected profile")
     return user
 

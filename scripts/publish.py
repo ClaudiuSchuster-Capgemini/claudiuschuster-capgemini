@@ -18,6 +18,15 @@ def git(*args, data=None, binary=False):
     return output if binary else output.decode().strip()
 
 
+def is_profile_remote(url):
+    # Only the owner and repository names can change capitalization.
+    for prefix in ("git@github.com:", "https://github.com/"):
+        if url.startswith(prefix) and url.endswith(".git"):
+            slug = url[len(prefix):-4]
+            return slug.isascii() and slug.lower() == REPO
+    return False
+
+
 def remote_commit(ref):
     lines = git("ls-remote", "--refs", "origin", ref).splitlines()
     if not lines:
@@ -85,8 +94,6 @@ if __name__ == "__main__":
     parser.add_argument("directory", type=Path)
     parser.add_argument("--main", required=True, help="expected main commit")
     args = parser.parse_args()
-    if git("remote", "get-url", "--push", "origin") not in (
-        f"git@github.com:{REPO}.git", f"https://github.com/{REPO}.git",
-    ):
+    if not is_profile_remote(git("remote", "get-url", "--push", "origin")):
         raise SystemExit("Unexpected profile repository")
     publish(args.directory, args.main)
