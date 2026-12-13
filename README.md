@@ -28,7 +28,7 @@ The breakdown by type covers only the work GitHub makes visible.
 
 ### Personal
 
-[Main profile on OSS-OO](https://oss-oo.io/ClaudiuSchuster) &nbsp;&nbsp;·&nbsp;&nbsp; [GitHub profile](https://github.com/ClaudiuSchuster)
+[Main profile on OSS-OO](https://oss-oo.io/ClaudiuSchuster) &nbsp;&nbsp;·&nbsp;&nbsp; [Website](https://claudiuschuster.de) &nbsp;&nbsp;·&nbsp;&nbsp; [GitHub profile](https://github.com/ClaudiuSchuster)
 
 ---
 
