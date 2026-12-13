@@ -75,7 +75,7 @@ def publish(directory, expected_main):
         print("Profile figures unchanged.")
         return expected_main
 
-    new = git("commit-tree", tree, "-p", expected_main, "-m", "Refresh the contribution calendar")
+    new = git("commit-tree", tree, "-p", expected_main, "-m", "Update profile statistics")
     # Require exactly one parent, then compare the remote to that same parent
     # at push time. An ordinary push alone would accept a concurrent rewind.
     if git("rev-list", "--parents", "-1", new) != f"{new} {expected_main}":
