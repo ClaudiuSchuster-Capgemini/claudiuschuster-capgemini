@@ -205,6 +205,20 @@ class PublishTest(unittest.TestCase):
                        "git@other.example:", "other@github.com:", "http://github.com/"):
             self.assertFalse(allowed(prefix + self.namespace["REPO"] + ".git"))
 
+    def test_refresh_credits_the_bot_as_author_and_committer(self):
+        workflow = (SCRIPT.parents[1] / ".github/workflows/profile.yml").read_text()
+        step = workflow.split("- name: Update figures/", 1)[1]
+        env = {}
+        for line in step.split("run: |", 1)[0].splitlines():
+            key, _, value = line.strip().partition(": ")
+            if key.startswith(("GIT_AUTHOR_", "GIT_COMMITTER_")):
+                env[key] = value.strip("'")
+        with patch.dict(os.environ, env):
+            commit = self.publish()
+        bot = "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+        actual = git(self.remote, "show", "-s", "--format=%an <%ae>%n%cn <%ce>", commit)
+        self.assertEqual(actual.splitlines(), [bot, bot])
+
     def test_figure_only_push_is_ignored(self):
         workflow = (SCRIPT.parents[1] / ".github/workflows/profile.yml").read_text()
         self.assertIn("  push:\n    branches: [main]\n    paths-ignore:\n      - 'figures/**'", workflow)

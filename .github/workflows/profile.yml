@@ -51,9 +51,11 @@ jobs:
         if: steps.revision.outputs.current == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          GIT_AUTHOR_NAME: 'github-actions[bot]'
+          GIT_AUTHOR_EMAIL: '41898282+github-actions[bot]@users.noreply.github.com'
+          GIT_COMMITTER_NAME: 'github-actions[bot]'
+          GIT_COMMITTER_EMAIL: '41898282+github-actions[bot]@users.noreply.github.com'
         run: |
           set -eu
-          git config --local user.name 'Claudiu Schuster'
-          git config --local user.email 'claudiu.schuster@capgemini.com'
           git config --local credential.https://github.com.helper '!gh auth git-credential'
           python3 -IB scripts/publish.py "$RUNNER_TEMP/figures" --main "$GITHUB_SHA"

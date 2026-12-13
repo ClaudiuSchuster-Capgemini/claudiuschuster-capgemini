@@ -37,7 +37,7 @@ The [workflow](../.github/workflows/profile.yml) runs on request, after source c
 2. [Draw the charts](../scripts/charts.py). After checking for missing dates and reconciling daily counts with the calendar total, the runner builds five SVGs and the text report. No external statistics service receives the data.
 3. [Publish changes](../scripts/publish.py). The job uses GitHub’s temporary repository token to commit changed files in [`figures/`](../figures/) on `main`. Updates that touch only this directory do not trigger another run. If `main` has moved, the job leaves that revision alone.
 
-The [refresh commits](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/commits/main/figures) are part of the public project history and may count towards my profile activity. Each report reflects the data GitHub returned before that update. Changing profile visibility later does not remove previously published counts. A failed data check leaves the last successful report in place.
+GitHub Actions now creates [refresh commits](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/commits/main/figures) as `github-actions[bot]`. They stay in the repository history. Earlier updates under my name may still count toward my activity. Each report reflects the data GitHub returned before that update. Changing profile visibility later does not remove previously published counts. A failed data check leaves the last successful report in place.
 
 <details>
 <summary>Testing and maintenance</summary>
