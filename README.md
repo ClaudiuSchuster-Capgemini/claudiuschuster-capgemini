@@ -7,7 +7,7 @@ I’m `Claudiu` — a human being from planet Earth and a generalist at heart.
 I like tracing a click from the screen all the way to the infrastructure behind it.<br>
 Sometimes the most useful thing I can do is make that click unnecessary.
 
-As a **Security Architect at Capgemini**, I help teams design cloud systems they can understand, secure and operate with confidence.
+As a **Security Architect at [Capgemini](https://github.com/Capgemini)**, I help teams design cloud systems they can understand, secure and operate with confidence.
 
 [My projects on OSS-OO](https://oss-oo.io/ClaudiuSchuster) · [Personal GitHub profile](https://github.com/ClaudiuSchuster)
 
