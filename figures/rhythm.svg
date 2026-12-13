@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="258" viewBox="0 0 410 258"
   role="img" aria-labelledby="rhythm-title rhythm-desc">
   <title id="rhythm-title">Weekly rhythm</title>
-  <desc id="rhythm-desc">14 Dec 2025 – 13 Dec 2026. 8 active days. 49 contributions by weekday. Monday 0, Tuesday 15, Wednesday 10, Thursday 3, Friday 0, Saturday 12, Sunday 9.</desc>
+  <desc id="rhythm-desc">14 Dec 2025 – 13 Dec 2026. 8 active days. 58 contributions by weekday. Monday 0, Tuesday 15, Wednesday 10, Thursday 3, Friday 0, Saturday 14, Sunday 16.</desc>
   <defs>
     <radialGradient id="rhythm-sky" cx="90%" cy="0%" r="80%">
       <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
@@ -22,26 +22,26 @@
   </g>
   <path d="M22 72.5H388" stroke="#2b465f"/>
   <text x="23" y="99" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#53ead4">8 active days</text>
-  <text x="387" y="99" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#adc3d9">49 contributions</text>
+  <text x="387" y="99" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#adc3d9">58 contributions</text>
   <path d="M23 136.5H387M23 177.5H387" stroke="#294259" stroke-dasharray="2 5"/>
   <path d="M23 218.5H387" stroke="#48647d"/>
   <text x="49" y="210" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#adc3d9">0</text>
   <text x="49" y="239" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Mon</text>
-  <rect x="88" y="136.00000" width="26" height="82.00000" rx="4.00000" fill="url(#rhythm-signal)"/>
-  <text x="101" y="128" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">15</text>
+  <rect x="88" y="141.12500" width="26" height="76.87500" rx="4.00000" fill="#66caff"/>
+  <text x="101" y="133.125" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">15</text>
   <text x="101" y="239" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Tue</text>
-  <rect x="140" y="163.33333" width="26" height="54.66667" rx="4.00000" fill="#66caff"/>
-  <text x="153" y="155.333" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">10</text>
+  <rect x="140" y="166.75000" width="26" height="51.25000" rx="4.00000" fill="#66caff"/>
+  <text x="153" y="158.75" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">10</text>
   <text x="153" y="239" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Wed</text>
-  <rect x="192" y="201.60000" width="26" height="16.40000" rx="4.00000" fill="#66caff"/>
-  <text x="205" y="193.6" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">3</text>
+  <rect x="192" y="202.62500" width="26" height="15.37500" rx="4.00000" fill="#66caff"/>
+  <text x="205" y="194.625" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">3</text>
   <text x="205" y="239" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Thu</text>
   <text x="257" y="210" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#adc3d9">0</text>
   <text x="257" y="239" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Fri</text>
-  <rect x="296" y="152.40000" width="26" height="65.60000" rx="4.00000" fill="#66caff"/>
-  <text x="309" y="144.4" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">12</text>
+  <rect x="296" y="146.25000" width="26" height="71.75000" rx="4.00000" fill="#66caff"/>
+  <text x="309" y="138.25" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">14</text>
   <text x="309" y="239" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Sat</text>
-  <rect x="348" y="168.80000" width="26" height="49.20000" rx="4.00000" fill="#66caff"/>
-  <text x="361" y="160.8" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">9</text>
+  <rect x="348" y="136.00000" width="26" height="82.00000" rx="4.00000" fill="url(#rhythm-signal)"/>
+  <text x="361" y="128" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#f3f8ff">16</text>
   <text x="361" y="239" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Sun</text>
 </svg>
