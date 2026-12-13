@@ -2,13 +2,13 @@
 
 [Profile](https://github.com/claudiuschuster-capgemini) · [How to read the charts](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/docs/activity.md) · [Calendar years](#calendar-years)
 
-**Profile calendar** · 2025-12-07 through 2026-12-12
+**Profile calendar** · 2025-12-14 through 2026-12-13
 
 | Contributions | Active days | Peak in one day |
 | ---: | ---: | ---: |
-| 39 | 7 | 14 |
+| 44 | 8 | 14 |
 
-GitHub includes **24** private and internal contributions as anonymous counts. The remaining **15** appear as **Other** in the chart.
+GitHub includes **24** private and internal contributions as anonymous counts. The remaining **20** appear as **Other** in the chart.
 
 ## Visible work
 
@@ -16,7 +16,7 @@ GitHub reports each category separately. Anonymous contributions count towards t
 
 | Category | Contributions | Distinct repositories |
 | --- | ---: | ---: |
-| Commits | 13 | 1 |
+| Commits | 18 | 1 |
 | Pull requests | 0 | 0 |
 | Reviews | 0 | 0 |
 | Issues | 0 | 0 |
@@ -30,31 +30,31 @@ Each year uses UTC dates from January through December. The current year is in p
 
 | Year | All contributions | Private and internal |
 | --- | ---: | ---: |
-| 2026 | 39 | 24 |
+| 2026 | 44 | 24 |
 
 ### Visible contributions by year
 
 | Year | Commits | Pull requests | Reviews | Issues | Repositories created |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2026 | 13 | 0 | 0 | 0 | 1 |
+| 2026 | 18 | 0 | 0 | 0 | 1 |
 
 ## Recent activity
 
-Each period ends on 2026-12-12. An active day has at least one contribution.
+Each period ends on 2026-12-13. An active day has at least one contribution.
 
 | Period | Contributions | Active days |
 | --- | ---: | ---: |
-| 7 days | 27 | 4 |
-| 28 days | 39 | 7 |
-| 90 days | 39 | 7 |
-| 180 days | 39 | 7 |
-| 365 days | 39 | 7 |
+| 7 days | 32 | 5 |
+| 28 days | 44 | 8 |
+| 90 days | 44 | 8 |
+| 180 days | 44 | 8 |
+| 365 days | 44 | 8 |
 
 Across the full profile calendar
 
 - Active weeks (Monday through Sunday) — 2
 - Longest run of consecutive active days — 3
-- Consecutive active days through 2026-12-12 — 1
+- Consecutive active days through 2026-12-13 — 2
 
 ## Monthly contributions
 
@@ -62,7 +62,7 @@ The chart shows the latest twelve calendar months. This table includes every mon
 
 | Month | Contributions | Active days |
 | --- | ---: | ---: |
-| 2026-12 | 39 | 7 |
+| 2026-12 | 44 | 8 |
 | 2026-11 | 0 | 0 |
 | 2026-10 | 0 | 0 |
 | 2026-09 | 0 | 0 |
@@ -87,8 +87,8 @@ Each row combines the same weekday across the full profile calendar.
 | Wednesday | 10 |
 | Thursday | 3 |
 | Friday | 0 |
-| Saturday | 11 |
-| Sunday | 0 |
+| Saturday | 12 |
+| Sunday | 4 |
 
 ## Account snapshot
 
@@ -105,6 +105,6 @@ These counts reflect the account at refresh time, regardless of the calendar dat
 | Closed issues | 0 |
 | Repositories starred | 0 |
 | Followers | 0 |
-| Following | 1 |
+| Following | 2 |
 
 [Back to my profile](https://github.com/claudiuschuster-capgemini) · [How to read the charts](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/docs/activity.md)
