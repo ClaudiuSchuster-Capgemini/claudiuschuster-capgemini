@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="258" viewBox="0 0 410 258"
   role="img" aria-labelledby="rhythm-title rhythm-desc">
   <title id="rhythm-title">Weekly rhythm</title>
-  <desc id="rhythm-desc">14 Dec 2025 – 16 Dec 2026. 9 active days. 61 contributions by weekday. Monday 3, Tuesday 15, Wednesday 10, Thursday 3, Friday 0, Saturday 14, Sunday 16.</desc>
+  <desc id="rhythm-desc">14 Dec 2025 – 17 Dec 2026. 9 active days. 61 contributions by weekday. Monday 3, Tuesday 15, Wednesday 10, Thursday 3, Friday 0, Saturday 14, Sunday 16.</desc>
   <defs>
     <radialGradient id="rhythm-sky" cx="90%" cy="0%" r="80%">
       <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
@@ -12,7 +12,7 @@
   </defs>
   <rect x=".5" y=".5" width="409" height="257" rx="15" fill="url(#rhythm-sky)" stroke="#284561"/>
   <text x="22" y="34" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#f3f8ff">Weekly rhythm</text>
-  <text x="23" y="55" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">14 Dec 2025 – 16 Dec 2026</text>
+  <text x="23" y="55" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">14 Dec 2025 – 17 Dec 2026</text>
   <g transform="translate(353 36) rotate(-23)" aria-hidden="true">
     <ellipse rx="37" ry="10" stroke="#487993" fill="none"/>
     <ellipse rx="24" ry="17" stroke="#355671" fill="none"/>
