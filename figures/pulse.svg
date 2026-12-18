@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="258" viewBox="0 0 410 258"
   role="img" aria-labelledby="pulse-title pulse-desc">
   <title id="pulse-title">Last 28 days</title>
-  <desc id="pulse-desc">20 Nov 2026 – 17 Dec 2026. Daily contributions. 61 contributions, 9 active days, daily peak 16. Week 1 0. Week 2 12. Week 3 16. Week 4 33.</desc>
+  <desc id="pulse-desc">21 Nov 2026 – 18 Dec 2026. Daily contributions. 64 contributions, 10 active days, daily peak 16. Week 1 0. Week 2 12. Week 3 16. Week 4 36.</desc>
   <defs>
     <radialGradient id="pulse-sky" cx="90%" cy="0%" r="80%">
       <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
@@ -12,7 +12,7 @@
   </defs>
   <rect x=".5" y=".5" width="409" height="257" rx="15" fill="url(#pulse-sky)" stroke="#284561"/>
   <text x="22" y="34" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#f3f8ff">Last 28 days</text>
-  <text x="23" y="55" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">20 Nov 2026 – 17 Dec 2026</text>
+  <text x="23" y="55" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">21 Nov 2026 – 18 Dec 2026</text>
   <g transform="translate(353 36) rotate(-23)" aria-hidden="true">
     <ellipse rx="37" ry="10" stroke="#487993" fill="none"/>
     <ellipse rx="24" ry="17" stroke="#355671" fill="none"/>
@@ -22,8 +22,8 @@
   </g>
   <path d="M22 72.5H388" stroke="#2b465f"/>
   <defs><linearGradient id="pulse-light" gradientUnits="userSpaceOnUse" y1="126" y2="214" x2="0"><stop stop-color="#53ead4" stop-opacity=".36"/><stop offset="1" stop-color="#66caff" stop-opacity=".025"/></linearGradient></defs>
-  <text x="23" y="99" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#f3f8ff">61 contributions</text>
-  <text x="236" y="99" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#53ead4">9 active days</text>
+  <text x="23" y="99" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#f3f8ff">64 contributions</text>
+  <text x="236" y="99" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#53ead4">10 active days</text>
   <text x="387" y="99" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#b8a2ff">Peak 16</text>
   <path d="M23 126.5H387M23 170.5H387" stroke="#294259" stroke-dasharray="2 5"/>
   <path d="M23 214.5H387" stroke="#48647d"/>
@@ -34,24 +34,26 @@
   <text x="250.5" y="238" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Week 3</text>
   <path d="M296 116V215" stroke="#254058" stroke-dasharray="2 4"/>
   <text x="341.5" y="238" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">Week 4</text>
-  <path d="M29.5 214C36 214 36 214 42.5 214C49 214 49 214 55.5 214C62 214 62 214 68.5 214C75 214 75 214 81.5 214C88 214 88 214 94.5 214C101 214 101 214 107.5 214C114 214 114 214 120.5 214C127 214 127 214 133.5 214C140 214 140 214 146.5 214C153 214 153 214 159.5 214C166 214 166 208.5 172.5 208.5C179 208.5 179 164.5 185.5 164.5C192 164.5 192 203 198.5 203C205 203 205 214 211.5 214C218 214 218 214 224.5 214C231 214 231 214 237.5 214C244 214 244 214 250.5 214C257 214 257 137 263.5 137C270 137 270 208.5 276.5 208.5C283 208.5 283 208.5 289.5 208.5C296 208.5 296 214 302.5 214C309 214 309 137 315.5 137C322 137 322 126 328.5 126C335 126 335 197.5 341.5 197.5C348 197.5 348 214 354.5 214C361 214 361 214 367.5 214C374 214 374 214 380.5 214V214H29.5Z" fill="url(#pulse-light)"/>
-  <path d="M29.5 214C36 214 36 214 42.5 214C49 214 49 214 55.5 214C62 214 62 214 68.5 214C75 214 75 214 81.5 214C88 214 88 214 94.5 214C101 214 101 214 107.5 214C114 214 114 214 120.5 214C127 214 127 214 133.5 214C140 214 140 214 146.5 214C153 214 153 214 159.5 214C166 214 166 208.5 172.5 208.5C179 208.5 179 164.5 185.5 164.5C192 164.5 192 203 198.5 203C205 203 205 214 211.5 214C218 214 218 214 224.5 214C231 214 231 214 237.5 214C244 214 244 214 250.5 214C257 214 257 137 263.5 137C270 137 270 208.5 276.5 208.5C283 208.5 283 208.5 289.5 208.5C296 208.5 296 214 302.5 214C309 214 309 137 315.5 137C322 137 322 126 328.5 126C335 126 335 197.5 341.5 197.5C348 197.5 348 214 354.5 214C361 214 361 214 367.5 214C374 214 374 214 380.5 214" fill="none" stroke="url(#pulse-signal)" stroke-width="2.4"/>
-  <circle cx="172.5" cy="208.5" r="6" fill="#66caff" opacity=".16"/>
-  <circle cx="172.5" cy="208.5" r="3" fill="#66caff" stroke="#091625"/>
-  <circle cx="185.5" cy="164.5" r="6" fill="#66caff" opacity=".16"/>
-  <circle cx="185.5" cy="164.5" r="3" fill="#66caff" stroke="#091625"/>
-  <circle cx="198.5" cy="203" r="6" fill="#66caff" opacity=".16"/>
-  <circle cx="198.5" cy="203" r="3" fill="#66caff" stroke="#091625"/>
-  <circle cx="263.5" cy="137" r="6" fill="#66caff" opacity=".16"/>
-  <circle cx="263.5" cy="137" r="3" fill="#66caff" stroke="#091625"/>
+  <path d="M29.5 214C36 214 36 214 42.5 214C49 214 49 214 55.5 214C62 214 62 214 68.5 214C75 214 75 214 81.5 214C88 214 88 214 94.5 214C101 214 101 214 107.5 214C114 214 114 214 120.5 214C127 214 127 214 133.5 214C140 214 140 214 146.5 214C153 214 153 208.5 159.5 208.5C166 208.5 166 164.5 172.5 164.5C179 164.5 179 203 185.5 203C192 203 192 214 198.5 214C205 214 205 214 211.5 214C218 214 218 214 224.5 214C231 214 231 214 237.5 214C244 214 244 137 250.5 137C257 137 257 208.5 263.5 208.5C270 208.5 270 208.5 276.5 208.5C283 208.5 283 214 289.5 214C296 214 296 137 302.5 137C309 137 309 126 315.5 126C322 126 322 197.5 328.5 197.5C335 197.5 335 214 341.5 214C348 214 348 214 354.5 214C361 214 361 197.5 367.5 197.5C374 197.5 374 214 380.5 214V214H29.5Z" fill="url(#pulse-light)"/>
+  <path d="M29.5 214C36 214 36 214 42.5 214C49 214 49 214 55.5 214C62 214 62 214 68.5 214C75 214 75 214 81.5 214C88 214 88 214 94.5 214C101 214 101 214 107.5 214C114 214 114 214 120.5 214C127 214 127 214 133.5 214C140 214 140 214 146.5 214C153 214 153 208.5 159.5 208.5C166 208.5 166 164.5 172.5 164.5C179 164.5 179 203 185.5 203C192 203 192 214 198.5 214C205 214 205 214 211.5 214C218 214 218 214 224.5 214C231 214 231 214 237.5 214C244 214 244 137 250.5 137C257 137 257 208.5 263.5 208.5C270 208.5 270 208.5 276.5 208.5C283 208.5 283 214 289.5 214C296 214 296 137 302.5 137C309 137 309 126 315.5 126C322 126 322 197.5 328.5 197.5C335 197.5 335 214 341.5 214C348 214 348 214 354.5 214C361 214 361 197.5 367.5 197.5C374 197.5 374 214 380.5 214" fill="none" stroke="url(#pulse-signal)" stroke-width="2.4"/>
+  <circle cx="159.5" cy="208.5" r="6" fill="#66caff" opacity=".16"/>
+  <circle cx="159.5" cy="208.5" r="3" fill="#66caff" stroke="#091625"/>
+  <circle cx="172.5" cy="164.5" r="6" fill="#66caff" opacity=".16"/>
+  <circle cx="172.5" cy="164.5" r="3" fill="#66caff" stroke="#091625"/>
+  <circle cx="185.5" cy="203" r="6" fill="#66caff" opacity=".16"/>
+  <circle cx="185.5" cy="203" r="3" fill="#66caff" stroke="#091625"/>
+  <circle cx="250.5" cy="137" r="6" fill="#66caff" opacity=".16"/>
+  <circle cx="250.5" cy="137" r="3" fill="#66caff" stroke="#091625"/>
+  <circle cx="263.5" cy="208.5" r="6" fill="#66caff" opacity=".16"/>
+  <circle cx="263.5" cy="208.5" r="3" fill="#66caff" stroke="#091625"/>
   <circle cx="276.5" cy="208.5" r="6" fill="#66caff" opacity=".16"/>
   <circle cx="276.5" cy="208.5" r="3" fill="#66caff" stroke="#091625"/>
-  <circle cx="289.5" cy="208.5" r="6" fill="#66caff" opacity=".16"/>
-  <circle cx="289.5" cy="208.5" r="3" fill="#66caff" stroke="#091625"/>
-  <circle cx="315.5" cy="137" r="6" fill="#66caff" opacity=".16"/>
-  <circle cx="315.5" cy="137" r="3" fill="#66caff" stroke="#091625"/>
-  <circle cx="328.5" cy="126" r="6" fill="#53ead4" opacity=".16"/>
-  <circle cx="328.5" cy="126" r="3" fill="#53ead4" stroke="#091625"/>
-  <circle cx="341.5" cy="197.5" r="6" fill="#66caff" opacity=".16"/>
-  <circle cx="341.5" cy="197.5" r="3" fill="#66caff" stroke="#091625"/>
+  <circle cx="302.5" cy="137" r="6" fill="#66caff" opacity=".16"/>
+  <circle cx="302.5" cy="137" r="3" fill="#66caff" stroke="#091625"/>
+  <circle cx="315.5" cy="126" r="6" fill="#53ead4" opacity=".16"/>
+  <circle cx="315.5" cy="126" r="3" fill="#53ead4" stroke="#091625"/>
+  <circle cx="328.5" cy="197.5" r="6" fill="#66caff" opacity=".16"/>
+  <circle cx="328.5" cy="197.5" r="3" fill="#66caff" stroke="#091625"/>
+  <circle cx="367.5" cy="197.5" r="6" fill="#66caff" opacity=".16"/>
+  <circle cx="367.5" cy="197.5" r="3" fill="#66caff" stroke="#091625"/>
 </svg>
