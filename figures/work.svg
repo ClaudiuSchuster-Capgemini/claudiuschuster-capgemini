@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="258" viewBox="0 0 410 258"
   role="img" aria-labelledby="work-title work-desc">
   <title id="work-title">Visible work</title>
-  <desc id="work-desc">14 Dec 2025 – 19 Dec 2026. Counts reported by GitHub. Commits 32. Pull requests 0. Issues 0. Reviews 0. Repositories created 1.</desc>
+  <desc id="work-desc">21 Dec 2025 – 20 Dec 2026. Counts reported by GitHub. Commits 32. Pull requests 0. Issues 0. Reviews 0. Repositories created 1.</desc>
   <defs>
     <radialGradient id="work-sky" cx="90%" cy="0%" r="80%">
       <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
@@ -12,7 +12,7 @@
   </defs>
   <rect x=".5" y=".5" width="409" height="257" rx="15" fill="url(#work-sky)" stroke="#284561"/>
   <text x="22" y="34" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#f3f8ff">Visible work</text>
-  <text x="23" y="55" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">14 Dec 2025 – 19 Dec 2026</text>
+  <text x="23" y="55" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#adc3d9">21 Dec 2025 – 20 Dec 2026</text>
   <g transform="translate(353 36) rotate(-23)" aria-hidden="true">
     <ellipse rx="37" ry="10" stroke="#487993" fill="none"/>
     <ellipse rx="24" ry="17" stroke="#355671" fill="none"/>
