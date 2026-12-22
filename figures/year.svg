@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="828" height="266" viewBox="0 0 828 266"
   role="img" aria-labelledby="year-title year-desc">
   <title id="year-title">Monthly contributions</title>
-  <desc id="year-desc">1 Jan 2026 – 21 Dec 2026. Total 64. 10 active days. Jan 2026 0. Feb 2026 0. Mar 2026 0. Apr 2026 0. May 2026 0. Jun 2026 0. Jul 2026 0. Aug 2026 0. Sep 2026 0. Oct 2026 0. Nov 2026 0. Dec 2026 64.</desc>
+  <desc id="year-desc">1 Jan 2026 – 22 Dec 2026. Total 64. 10 active days. Jan 2026 0. Feb 2026 0. Mar 2026 0. Apr 2026 0. May 2026 0. Jun 2026 0. Jul 2026 0. Aug 2026 0. Sep 2026 0. Oct 2026 0. Nov 2026 0. Dec 2026 64.</desc>
   <defs>
     <radialGradient id="year-sky" cx="92%" cy="0%" r="80%">
       <stop stop-color="#122e48"/><stop offset="1" stop-color="#091625"/>
@@ -19,7 +19,7 @@
     <path d="M0-13Q1-1 12 0Q1 1 0 13Q-1 1-12 0Q-1-1 0-13Z" fill="#66caff"/>
   </g>
   <text x="24" y="36" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#f3f8ff">Monthly contributions</text>
-  <text x="25" y="62" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" fill="#adc3d9">1 Jan 2026 – 21 Dec 2026</text>
+  <text x="25" y="62" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" fill="#adc3d9">1 Jan 2026 – 22 Dec 2026</text>
   <text x="465" y="37" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" fill="#53ead4">64</text>
   <text x="465" y="62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#adc3d9">total</text>
   <text x="625" y="37" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" fill="#b8a2ff">10</text>
