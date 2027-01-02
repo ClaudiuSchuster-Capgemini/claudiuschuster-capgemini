@@ -2,7 +2,7 @@
 
 [Profile](https://github.com/claudiuschuster-capgemini) · [How to read the charts](https://github.com/claudiuschuster-capgemini/claudiuschuster-capgemini/blob/main/docs/activity.md) · [Calendar years](#calendar-years)
 
-**Profile calendar** · 2025-12-28 through 2027-01-01
+**Profile calendar** · 2025-12-28 through 2027-01-02
 
 | Contributions | Active days | Peak in one day |
 | ---: | ---: | ---: |
@@ -42,7 +42,7 @@ Each year uses UTC dates from January through December. The current year is in p
 
 ## Recent activity
 
-Each period ends on 2027-01-01. An active day has at least one contribution.
+Each period ends on 2027-01-02. An active day has at least one contribution.
 
 | Period | Contributions | Active days |
 | --- | ---: | ---: |
@@ -56,7 +56,7 @@ Across the full profile calendar
 
 - Active weeks (Monday through Sunday) — 3
 - Longest run of consecutive active days — 3
-- Consecutive active days through 2027-01-01 — 0
+- Consecutive active days through 2027-01-02 — 0
 
 ## Monthly contributions
 
